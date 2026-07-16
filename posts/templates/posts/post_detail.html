@@ -1,0 +1,54 @@
+{% extends 'posts/base.html' %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <h1>{{post.title}}</h1>
+
+    {% if post.image %}
+        <img src="{{post.image.url}}" class="img-fluid" width="500">
+    {% endif %}
+
+    <p>{{post.content}}</p>
+
+    <p>
+        By: {{post.author}}
+    </p>
+
+    <p>
+        Date: {{post.created_at}}
+    </p>
+
+</div>
+
+
+<h3>Add Comment</h3>
+
+<form action="{% url 'add_comment' post.id %}" method="POST">
+    {% csrf_token %}
+
+    <textarea name="text" placeholder="Write your comment"></textarea>
+
+    <button type="submit">
+        Comment
+    </button>
+</form>
+<h3>Comments</h3>
+
+{% for comment in comments %}
+
+<p>
+    <strong>{{comment.user}}</strong>
+    : {{comment.text}}
+</p>
+
+<small>{{comment.date}}</small>
+
+{% empty %}
+
+<p>No comments yet.</p>
+
+{% endfor %}
+
+{% endblock %}
