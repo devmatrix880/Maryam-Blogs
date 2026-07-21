@@ -1,15 +1,15 @@
-# Maryam Blogs
+# Maryam Blogs 📝
 
-A Django-based blog website built using Python and Django.
+A Django based blogging website where users can create, edit, delete and view blog posts.
 
 ## Features
 
-- User Registration
-- User Login & Logout
-- Create Posts
-- Edit Posts
-- Delete Posts
-- View Blog Posts
+- User Registration and Login
+- Create Blog Posts
+- Edit Blog Posts
+- Delete Blog Posts
+- Upload Images with Posts
+- Modern UI Design with CSS animations
 
 ## Technologies Used
 
@@ -17,8 +17,9 @@ A Django-based blog website built using Python and Django.
 - Django
 - HTML
 - CSS
-- SQLite
+- Bootstrap
+- SQLite Database
 
 ## Author
 
-**Maryam Zahra**
+Maryam Zahra
