@@ -2,11 +2,23 @@
 
 {% block content %}
 
-<h3>Are you sure you want to delete "{{ post.title }}"?</h3>
+<div class="delete-container">
 
-<form method="POST">
-    {% csrf_token %}
-    <input type="submit" value="Delete">
-</form>
+    <h3>Are you sure you want to delete "{{ post.title }}"?</h3>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <button type="submit" class="delete-btn">
+            Delete
+        </button>
+
+        <a href="{% url 'home' %}" class="cancel-btn">
+            Cancel
+        </a>
+
+    </form>
+
+</div>
 
 {% endblock %}

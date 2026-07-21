@@ -2,43 +2,33 @@
 
 {% block content %}
 
-<div class="container mt-5">
+<div class="form-container">
 
-<h1>Edit Your Post</h1>
+    <h1>Edit Your Post</h1>
 
-<form action="" method="POST" enctype="multipart/form-data">
+    <form action="" method="POST" enctype="multipart/form-data">
 
-    {% csrf_token %}
+        {% csrf_token %}
 
-    <label>Title of Blog Post</label>
-    <input 
-        type="text" 
-        name="title" 
-        value="{{post.title}}"
-        class="form-control"
-    >
+        <label>Title of Blog Post</label>
+        <input 
+            type="text" 
+            name="title" 
+            value="{{post.title}}"
+        >
 
-    <br>
+        <label>Content of Blog</label>
+        <textarea name="content">{{post.content}}</textarea>
 
-    <label>Content of Blog</label>
-    <textarea 
-        name="content" 
-        class="form-control"
-    >{{post.content}}</textarea>
+        <label>Comments</label>
+        <textarea name="comments">{{post.comments}}</textarea>
 
-    <br>
+        <label>Image</label>
+        <input type="file" name="image">
 
-    <label>Comments</label>
-    <textarea 
-        name="comments" 
-        class="form-control"
-    >{{post.comments}}</textarea>
+        <input type="submit" value="Update Post" class="login-btn">
 
-    <br>
-
-    <input type="submit" value="Update Post" class="btn btn-primary">
-
-</form>
+    </form>
 
 </div>
 
