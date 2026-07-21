@@ -23,3 +23,14 @@ A Django based blogging website where users can create, edit, delete and view bl
 ## Author
 
 Maryam Zahra
+
+## Project Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Create Post Page
+![Create Post](screenshots/create-post.png)
